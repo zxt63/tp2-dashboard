@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion · Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="body body--auth">
+  <main class="auth">
+    <h1 class="auth__title">Connexion</h1>
+    <p class="auth__intro">Accédez au suivi des étudiants.</p>
+
+    <form class="form" id="connexion" novalidate>
+      <div class="form__group">
+        <label class="form__label" for="email">E-mail</label>
+        <input class="form__input" id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email" required>
+        <small class="erreur" id="err-email"></small>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="password">Mot de passe</label>
+        <input class="form__input" id="password" name="password" type="password" autocomplete="current-password" aria-describedby="err-password" required>
+        <small class="erreur" id="err-password"></small>
+      </div>
+
+      <button class="btn btn--primary" type="submit">Se connecter</button>
+    </form>
+
+    <p class="auth__lien">Pas encore de compte ? <a class="lien" href="register.html">Créer un compte</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription · Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body class="body body--auth">
+  <main class="auth">
+    <h1 class="auth__title">Inscription</h1>
+    <p class="auth__intro">Créez votre compte en quelques secondes.</p>
+
+    <form class="form" id="inscription" novalidate>
+      <div class="form__group">
+        <label class="form__label" for="nom">Nom</label>
+        <input class="form__input" id="nom" name="nom" type="text" autocomplete="name" aria-describedby="err-nom" required>
+        <small class="erreur" id="err-nom"></small>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="email">E-mail</label>
+        <input class="form__input" id="email" name="email" type="email" autocomplete="email" aria-describedby="err-email" required>
+        <small class="erreur" id="err-email"></small>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="password">Mot de passe</label>
+        <input class="form__input" id="password" name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="err-password" required>
+        <small class="erreur" id="err-password"></small>
+      </div>
+
+      <div class="form__group">
+        <label class="form__label" for="confirmation">Confirmation du mot de passe</label>
+        <input class="form__input" id="confirmation" name="confirmation" type="password" autocomplete="new-password" aria-describedby="err-confirmation" required>
+        <small class="erreur" id="err-confirmation"></small>
+      </div>
+
+      <button class="btn btn--primary" type="submit">Créer mon compte</button>
+    </form>
+
+    <p class="auth__lien">Déjà inscrit ? <a class="lien" href="login.html">Se connecter</a></p>
+  </main>
+</body>
+</html>

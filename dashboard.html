@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord · Suivi des étudiants</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7" defer></script>
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body class="body">
+  <div class="layout">
+    <header class="header">
+      <h1 class="header__titre">Suivi des étudiants</h1>
+      <a class="btn btn--clair" href="login.html">Déconnexion</a>
+    </header>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__liste">
+        <li><a class="nav__lien nav__lien--actif" href="#statistiques" aria-current="page">Statistiques</a></li>
+        <li><a class="nav__lien" href="#graphiques">Graphiques</a></li>
+        <li><a class="nav__lien" href="#inscriptions">Inscriptions</a></li>
+      </ul>
+    </nav>
+
+    <main class="main">
+      <section class="stats" id="statistiques" aria-labelledby="titre-stats">
+        <h2 class="visuellement-cache" id="titre-stats">Statistiques</h2>
+        <article class="stat"><p class="stat__label">Étudiants</p><p class="stat__valeur">124</p></article>
+        <article class="stat"><p class="stat__label">Présence</p><p class="stat__valeur">92 %</p></article>
+        <article class="stat"><p class="stat__label">Moyenne</p><p class="stat__valeur">13,4</p></article>
+        <article class="stat"><p class="stat__label">TP rendus</p><p class="stat__valeur">87 %</p></article>
+      </section>
+
+      <section class="graphiques" id="graphiques" aria-labelledby="titre-graphiques">
+        <h2 class="visuellement-cache" id="titre-graphiques">Graphiques</h2>
+        <article class="panneau">
+          <h3 class="panneau__titre">Inscriptions par mois</h3>
+          <div class="graphique"><canvas id="graph-inscriptions" role="img" aria-label="Courbe des inscriptions : 32 en septembre, 45 en octobre, 28 en novembre, 19 en décembre"></canvas></div>
+        </article>
+        <article class="panneau">
+          <h3 class="panneau__titre">Répartition par filière</h3>
+          <div class="graphique"><canvas id="graph-filieres" role="img" aria-label="Anneau de répartition : Développement 48, Réseaux 32, Data 26, Cybersécurité 18"></canvas></div>
+        </article>
+      </section>
+
+      <section class="panneau" id="inscriptions" aria-labelledby="titre-inscriptions">
+        <h2 class="panneau__titre" id="titre-inscriptions">Dernières inscriptions</h2>
+        <div class="tableau-conteneur">
+          <table class="tableau">
+            <caption class="visuellement-cache">Les 5 dernières inscriptions</caption>
+            <thead>
+              <tr>
+                <th scope="col">Nom</th>
+                <th scope="col">Filière</th>
+                <th scope="col">Date</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Salma Benali</td><td>Data</td><td>05/12/2026</td></tr>
+              <tr><td>Youssef El Idrissi</td><td>Développement</td><td>04/12/2026</td></tr>
+              <tr><td>Imane Haddad</td><td>Réseaux</td><td>03/12/2026</td></tr>
+              <tr><td>Omar Tazi</td><td>Cybersécurité</td><td>02/12/2026</td></tr>
+              <tr><td>Nadia Cherkaoui</td><td>Développement</td><td>01/12/2026</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
